@@ -1,0 +1,80 @@
+:root{
+    --primary-color: blue;
+    --secondary-color: white;
+    --padding: 20px;
+}
+
+h1{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: var(--padding);
+}
+
+p{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: var(--padding);
+}
+/* -webkit- and moz */
+#example-one{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    background: yellow;
+}
+
+#example-two{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    border: 3px solid yellow;
+}
+
+#example-three{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 5px 60px 5px;
+    background: blue;
+}
+
+#example-four{
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px/30px;
+    background: yellow;
+}
+
+#example-five{
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border-width: 25px;
+    border-style: solid;
+    border-image: url(../css/download\ \(1\).jpg) 25 25 round;
+}
+
+#example-six{
+    width: 300px;
+    height: 150px;
+    border: 2px solid black;
+    background: 
+     url(../css/download\ \(1\).jpg) no-repeat center /120px 120px,
+     url(../css/tech-stack\ \(1\).webp) repeat
+     ;
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    margin-left: 10px;
+    /* box-shadow: 10px 10px 10px 0px gray; */
+    /* box-shadow: -10px 0px 10px 0px gray; */
+    box-shadow: inset 0px 0px 10px black;
+}
+
+
